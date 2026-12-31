@@ -5,7 +5,7 @@
 
 **If your team has to double-check every change an agent makes, show me one it got wrong.** I'll help you decide which checks to automate and which need human judgment.
 
-[Contact me on X](https://x.com/whybabyface) · [Русский](https://github.com/takeitfromkai/.github/blob/main/profile/README.ru.md)
+[Contact me on X](https://x.com/whybabyface) · [Telegram](https://t.me/kaiwillmakeit) · [Русский](https://github.com/takeitfromkai/.github/blob/main/profile/README.ru.md)
 
 ## What went wrong and how I fixed it
 

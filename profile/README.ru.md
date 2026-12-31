@@ -5,7 +5,7 @@
 
 **Если вашей команде приходится перепроверять каждую правку агента, покажите мне задачу, с которой он не справился.** Я помогу выбрать, какие проверки автоматизировать, а какие оставить за человеком.
 
-[Написать мне в X](https://x.com/whybabyface) · [English](https://github.com/takeitfromkai)
+[Написать мне в X](https://x.com/whybabyface) · [Telegram](https://t.me/kaiwillmakeit) · [English](https://github.com/takeitfromkai)
 
 ## Какие проблемы возникали и как я их решил
 
